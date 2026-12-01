@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Danh sách sản phẩm công nghệ với chức năng tìm kiếm nhanh.">
+  <title>Danh sách sản phẩm | TechStore</title>
+  <link rel="preconnect" href="https://images.unsplash.com">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <nav class="navigation" aria-label="Điều hướng chính">
+      <a class="brand" href="#" aria-label="TechStore - Trang chủ">
+        <span class="brand-mark" aria-hidden="true">T</span>
+        <span>tech<span class="brand-accent">store</span></span>
+      </a>
+      <span class="header-note">Đồ công nghệ bạn yêu thích</span>
+    </nav>
+
+    <div class="hero">
+      <p class="eyebrow">BÀI TẬP 35 · JAVASCRIPT</p>
+      <h1>Tìm món đồ <span>công nghệ</span> tiếp theo</h1>
+      <p class="hero-copy">Khám phá sản phẩm phù hợp với bạn trong bộ sưu tập của chúng tôi.</p>
+      <form class="search-form" role="search" autocomplete="off">
+        <label class="visually-hidden" for="searchInput">Tìm theo tên sản phẩm</label>
+        <span class="search-icon" aria-hidden="true">⌕</span>
+        <input
+          id="searchInput"
+          type="search"
+          placeholder="Thử tìm iPhone, laptop, tai nghe..."
+          aria-describedby="searchHint"
+        >
+        <button id="clearBtn" class="clear-button" type="button" aria-label="Xóa từ khóa" hidden>
+          Xóa
+        </button>
+      </form>
+      <p id="searchHint" class="search-hint">Tìm kiếm không phân biệt chữ hoa và chữ thường.</p>
+    </div>
+  </header>
+
+  <main class="main-content">
+    <section aria-labelledby="productsHeading">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow section-eyebrow">BỘ SƯU TẬP</p>
+          <h2 id="productsHeading">Sản phẩm nổi bật</h2>
+        </div>
+        <p id="resultCount" class="result-count" aria-live="polite"></p>
+      </div>
+
+      <p id="errorMessage" class="error-message" role="status" hidden></p>
+      <div id="productList" class="product-grid"></div>
+    </section>
+
+    <section class="logic-panel" aria-labelledby="logicHeading">
+      <p class="eyebrow section-eyebrow">CÁCH HOẠT ĐỘNG</p>
+      <h2 id="logicHeading">Tìm kiếm an toàn và gọn nhẹ</h2>
+      <div class="logic-grid">
+        <article>
+          <h3>An toàn với input</h3>
+          <p>Từ khóa chỉ được chuẩn hóa rồi so sánh như văn bản. Nội dung sản phẩm và thông báo được đưa vào trang bằng <code>textContent</code>, không ghép input vào HTML, giúp tránh thực thi mã chèn vào.</p>
+        </article>
+        <article>
+          <h3>Tìm kiếm hiệu quả</h3>
+          <p>Tên sản phẩm được chuyển về chữ thường một lần khi khởi tạo. Mỗi lần gõ chỉ cần lọc mảng bằng <code>includes()</code>; với danh sách nhỏ, cách này nhanh và dễ hiểu.</p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">Bài tập 35 · Danh sách sản phẩm</footer>
+</body>
+</html>
